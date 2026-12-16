@@ -6,6 +6,8 @@
     ./noctalia
     ./shell
     ./fcitx5.nix
+    ./firefox.nix
+    ./qbittorrent.nix
   ];
 
   xdg.userDirs = {
