@@ -17,6 +17,9 @@
     ];
 
     shell = pkgs.fish;
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOKC1N7Lw0GxrK+9RCI5Gm7dfZ7jiUQwT0HzrXBPJrBS"
+    ];
   };
 
   home-manager = {
