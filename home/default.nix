@@ -5,9 +5,11 @@
     ./niri
     ./noctalia
     ./shell
+    ./appearance.nix
     ./fcitx5.nix
     ./firefox.nix
     ./qbittorrent.nix
+    ./fonts.nix
   ];
 
   xdg.userDirs = {

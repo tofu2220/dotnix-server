@@ -1,0 +1,27 @@
+{ pkgs, ... }:
+
+{
+  home.pointerCursor = {
+    enable = true;
+    package = pkgs.phinger-cursors;
+    name = "phinger-cursors-light";
+    size = 24;
+
+    gtk.enable = true;
+    x11.enable = true;
+  };
+
+  gtk = {
+    enable = true;
+
+    theme = {
+      package = pkgs.colloid-gtk-theme;
+      name = "Colloid";
+    };
+
+    iconTheme = {
+      package = pkgs.colloid-icon-theme;
+      name = "Colloid";
+    };
+  };
+}
