@@ -8,8 +8,9 @@
     ./appearance.nix
     ./fcitx5.nix
     ./firefox.nix
-    ./qbittorrent.nix
     ./fonts.nix
+    ./mpv.nix
+    ./qbittorrent.nix
   ];
 
   xdg.userDirs = {
