@@ -8,6 +8,7 @@
     ./appearance.nix
     ./fcitx5.nix
     ./firefox.nix
+    ./foliate.nix
     ./fonts.nix
     ./mpv.nix
     ./qbittorrent.nix
