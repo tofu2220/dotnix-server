@@ -3,6 +3,7 @@
     ./compability
     ./core
     ./desktop
+    ./gaming
     ./services
   ];
 }
