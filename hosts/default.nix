@@ -1,6 +1,8 @@
+{ inputs, ... }:
+
 {
   imports = [
-    ../system
+    (inputs.import-tree ../system)
   ];
 
   system.stateVersion = "26.11";
