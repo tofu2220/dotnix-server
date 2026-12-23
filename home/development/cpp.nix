@@ -8,7 +8,6 @@
     # Linker (Consider install lld or mold later)
 
     # Build tools
-    gnumake
     meson
     ninja
     pkg-config
